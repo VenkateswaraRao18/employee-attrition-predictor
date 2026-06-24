@@ -1,0 +1,13 @@
+{
+  "n_total": 294,
+  "n_treated": 58,
+  "control_churn_rate": 19.0476,
+  "treatment_churn_rate": 17.0068,
+  "churns_prevented": 6,
+  "chi2_statistic": 0.2877,
+  "p_value": 0.5917,
+  "significant": false,
+  "revenue_saved_annual": 468000.0,
+  "intervention_cost": 29000.0,
+  "roi_pct": 1513.79
+}

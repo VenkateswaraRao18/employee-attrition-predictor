@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+.env
+.venv
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Node / Next.js
+frontend/node_modules/
+frontend/.next/
+frontend/.env.local
+frontend/out/
+
+# Keep outputs (plots + model needed for demo)
+# outputs/models/ and outputs/figures/ are intentionally committed
+
+# Large data — dataset is small (224KB) so we commit it
+# If you add larger datasets, add them here:
+# data/*.csv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Logs
+*.log
